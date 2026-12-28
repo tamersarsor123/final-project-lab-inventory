@@ -91,6 +91,11 @@
 
 **תשובה:** ממתינים. ניצן בחו״ל.
 
+
+## Quartzy – תשובה ומייל המשך (28.12)
+- **28.12, Alyson Straus (Director of Customer Support, Quartzy), כרטיס #6926704:** "At this time, Quartzy is free to use for academic and nonprofit labs outside the U.S." לא נענו: תמיכה באפליקציה בישראל ושילוב עם TAFNIT.
+- **28.12, נשלח מים (באנגלית):** ארבע שאלות המשך: אפליקציה וסריקת ברקוד בישראל; אישורים לפי סכום עם מאשר נוסף מעל סף; חיבור למערכת רכש חיצונית כמו TAFNIT (punchout או ייצוא); ייבוא הזמנות ומלאי קיימים מ-Excel/CSV.
+
 </div>
 
 
